@@ -34,7 +34,6 @@ The classification principle of HKC is human-centered, distinguishing the relati
 **Relationship between Human and Nature**: This part of the content can be classified as natural science and technology.
 
 
-
 ## 3 HKC Classification
 
 The specifics of the HKC classification method is as follows, generally following the UDC classification method, and some classifications have been adjusted. The latest and more detailed content will be promptly published on the HKC website, please see: https://hkc.wiki
@@ -45,39 +44,41 @@ HKC uses the following principles for sorting classifications: chronological ord
 
 Sorted causally.
 
-000: Philosophy
+0: Philosophy
 
-010: Metaphysics
+01: Metaphysics
 
-020: Epistemology
+02: Epistemology
 
-030: Logic
+03: Logic
 
-040: Aesthetics
+04: Aesthetics
 
-050: Ethics
+05: Ethics
 
-060: Psychology
+06: Psychology
 
-070: Vijnanavada: This is a new classification added to the philosophy category. Buddhist Vijnanavada has a huge and irreplaceable role in understanding the world and knowing oneself.
+07: Consciousness Studies: This is a new classification added to the philosophy category. It contains Vijnanavada (071). Buddhist Vijnanavada has a huge and irreplaceable role in understanding the world and knowing oneself.
 
 ### 3.2 H1：The relationship between Human and the Divine
 
 Sorted chronologically in the order of religions' emergences.
 
-110: Hinduism
+11: Hinduism
 
-120: Judaism
+12: Judaism
 
-130: Buddhism
+13: Buddhism
 
-140: Christianity
+14: Christianity
 
-150: Islam
+15: Taoism
 
-160: Bahá'í
+16: Islam
 
-170: National Religion
+17: Bahá'í Faith
+
+18: Ethnic Religion
 
 [Note] According to HKC's definition of religion, the problem raised by Matteo Ricci, an Italian Catholic missionary who came to China in the 17th century, can be solved. That is, "Is Confucianism a religion?"<sup>[5]</sup>, which has caused many debates in the academic world. In fact, the answer is very direct and simple: Confucianism is not a religion since it focuses not on the relationship between human and the Divine, but on the relationship between human and human.
 
@@ -86,103 +87,109 @@ Sorted chronologically in the order of religions' emergences.
 
 Sorted causally. This category occupies 3 major categories numbered 3/4/5, which are society/culture/art. The UDC cultural and artistic classification numbering are 8 and 7, which have been adjusted here.
 
-**200：Society** 
+**2: Society** 
 
 Sorted in chronological order of contact between people.
 
-210: Family
+21: Family
 
-220: Society
+22: Sociology
 
-230: Economy
+23: Economics
 
-240: Politics
+24: Politics
 
-250: Law
+25: Law
 
-260: Nation
+26: State
 
-270: Globalization
+27: Globalization
 
-280: Management
+28: Management
 
 
-**300: Culture**
+**3: Culture**
 
 The UDC stipulates that this category is defined by each library themselves.
 
-310: Education
+31: Education
 
-320: Linguistics
+32: Linguistics
 
-330: History
+33: History
 
-340: Anthropology
+34: Geography
 
-350: National Culture
+35: Anthropology
 
-**400: Art**
+36: National Culture
+
+**4: Art**
 
 Sorted in chronological order of emergence.
 
-410: Music
+41: Music
 
-420: Painting
+42: Painting
 
-430: Literature
+43: Literature
 
-440: Dance and Drama
+44: Dance and Theater
 
-450: Sculpture
+45: Sculpture
 
-460: Photography and Film
+46: Photography and Film
 
-470: Games and Sports
+47: Games and Sports
 
-480: National Art
+48: National Art
 
 
 ### 3.4 H3: The relationship between Human and Nature
 
 This category is divided into science and technology, and reserving a major category for future technologies.
 
-**500 Science**
+**5: Science**
 
 Sorted in both chronological order of emergence and causality.
 
-510: Mathematics
+51: Math
 
-520: Biology
+52: Biology
 
-530: Physics
+53: Physics
 
-540: Chemistry
+54: Chemistry
 
-550: Geology
+55: Geoscience
 
-560: Astronomy
+56: Astronomy
 
-**600 Technology**
+57: Medicine
+
+**6: Technology**
 
 Sorted in chronological order of emergence.
 
-610: Medicine
+61: Agriculture
 
-620: Agriculture
+62: Industry
 
-630: Industry
+63: Materials
 
-640: Materials Science 
+64: Architecture
 
-650: Architecture 
+65: Transportation
 
-660: Transportation 
+66: Energy
 
-670: Energy 
+67: Communication
 
-680: Information and Communication 
+68: Information
 
-690: Aerospace 
+69: Aeronautics
+
+6A: Astronautics
 
 
 ### 3.5 H4: The relationship between Human and New Civilization
@@ -193,43 +200,80 @@ In addition, there is a kind of relationship-corresponding object in nature that
 
 Based on these two reasons, a new kind of relationship was established: relationship between human and new civilization.
 
-710: Futurology
+71: Futurology
 
-720: Artificial Intelligence 
+72: Artificial SuperIntelligence
 
-730: Artificial Life 
+73: Artificial Life
 
-740: Solar Civilization 
+74: Solar System Civilization
 
-750: Galactic Civilization
+75: Galactic Civilization
 
-760: Cosmos Civilization
+76: Cosmic Civilization
 
 ## 4 HKC numbering method
 
 HKC uses dotted hexadecimal numbering to achieve maximum expansion.
 
-The format is ABC.X.Y, with a total of 5 levels. The first three levels are hexadecimal values from 0-9, A-F, each level expressing up to 16 major categories; after this, it is separated by decimal points ".", and up to three levels of numbering can be set; the last two levels X/Y use sequential decimal numbers, and each level can be expanded to a maximum of 255. Therefore, the maximum code of this classification method is FFF.255.255, far exceeding the amount of classifications currently required by human knowledge.
+The format is ABC.X.Y, with a total of 5 levels. **The length of a code equals its level**: each further digit or segment goes one level down. The first three levels A, B and C are hexadecimal digits (0-9, A-F), each level expressing up to 16 major categories; the last two levels X and Y are separated by decimal points "." and use sequential decimal numbers, and each level can be expanded to a maximum of 255. Therefore, the maximum code of this classification method is FFF.255.255, far exceeding the amount of classifications currently required by human knowledge.
 
-- [ ] A: Represents Knowledge  **(System)**, for example, 0 represents philosophy, 1 represents religion, 6 represents technology, and the maximum can be represented as F, that is, 000, 100, 600, F00;
+| Level | Code | Name | Type |
+| --- | --- | --- | --- |
+| 1 | 6 | Technology | System |
+| 2 | 68 | Information | Category |
+| 3 | 682 | Computer | Discipline |
+| 4 | 682.2 | Programming Language | Domain |
+| 5 | 682.2.9 | Go | Subdomain |
 
-- [ ] B: Represents the category under A's system **(Category)**, for example, in the technology category 600, 8 represents the information and communication industry, that is, 680; the maximum can be represented as F, that is, 6F0;
+- A: Represents the knowledge **System**. For example, 0 represents philosophy, 1 represents religion, 6 represents technology;
 
-- [ ] C: Represents the discipline  under B's industry **(Discipline)**, for example, in the information and communication industry 680, 2 represents computer science, that is, 682; the maximum can be represented as F, that is, 68F;
+- B: Represents the **Category** under system A. For example, in technology 6, 8 represents information, that is, 68;
 
-- [ ] X: Represents the domain under C's subject **(Domain)**. For example, in computer science 682, 3 represents software engineering domain, that is, 682.3. The maximum value is 255;
+- C: Represents the **Discipline** under category B. For example, in information 68, 2 represents computer, that is, 682;
 
-- [ ] Y: Represents the subdomain under X's domain **(Subdomain)**. For example, in software engineering 682.3, 2 represents requirement analysis, that is, 682.3.2. The maximum value is 255;
+- X: Represents the **Domain** under discipline C. For example, in computer 682, 3 represents software engineering, that is, 682.3. The maximum value is 255;
 
-Since each Discipline/Domain has various amounts of knowledge classifications, only the first three levels are required in the numbering and the last two levels are optional. For example,"Judaism" is coded as 120. Historically Judaism has not had many branches and its teachings are relatively complete and unified so it has no XY levels.
+- Y: Represents the **Subdomain** under domain X. For example, in software engineering 682.3, 1 represents requirement and design, that is, 682.3.1. The maximum value is 255;
 
-The corresponding relationship of HKC coding architecture: 
-![](https://arweave.net/CAerNU5MEXdOCmNauO-4r07RrCy0wPyGbOMhuffXNO0)
+A 0 after the first position represents an overview class. For example, 60 is Technology Overview and 682.0 is Computer Overview. 60 and 6 are two different classes.
+
+X and Y are integers, not decimal fractions. For example, 682.10 is on the same level as 682.1, not below it.
+
+Since each discipline or domain has a different number of classifications, a code does not need all 5 levels. For example, "Judaism" is coded as 12. Historically Judaism has not had many branches and its teachings are relatively complete and unified, so it has no lower levels.
 
 
 ## 5 HKC Scope of Use
 
 Due to its high expandability, HKC can not only classify traditional books in libraries, but also classify the numerous electronic publications in the information society, and is more suitable for classifying future human knowledge.
+
+
+## 6 Download
+
+The latest version from [hkc.wiki](https://hkc.wiki/en/):
+
+| Language | Folder | Bookmark | JSON |
+| --- | --- | --- | --- |
+| 简体中文 | [Download](https://hkc.wiki/downloads/hkc-folder-zh-hans.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-zh-hans.zip) | [Download](https://hkc.wiki/downloads/hkc-json-zh-hans.zip) |
+| English | [Download](https://hkc.wiki/downloads/hkc-folder-en-us.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-en-us.zip) | [Download](https://hkc.wiki/downloads/hkc-json-en-us.zip) |
+| Français | [Download](https://hkc.wiki/downloads/hkc-folder-fr-fr.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-fr-fr.zip) | [Download](https://hkc.wiki/downloads/hkc-json-fr-fr.zip) |
+| Español | [Download](https://hkc.wiki/downloads/hkc-folder-es-es.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-es-es.zip) | [Download](https://hkc.wiki/downloads/hkc-json-es-es.zip) |
+| Русский | [Download](https://hkc.wiki/downloads/hkc-folder-ru-ru.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-ru-ru.zip) | [Download](https://hkc.wiki/downloads/hkc-json-ru-ru.zip) |
+| العربية | [Download](https://hkc.wiki/downloads/hkc-folder-ar-sa.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-ar-sa.zip) | [Download](https://hkc.wiki/downloads/hkc-json-ar-sa.zip) |
+
+- **Folder**: empty folders in the structure of HKC. Unzip them and use them to organize your files.
+- **Bookmark**: an HTML file that you can import into a browser.
+- **JSON**: the whole HKC classification, for queries with jq and similar tools.
+
+
+## 7 License
+
+The HKC classification and the content of this repository are licensed under the [Creative Commons Attribution-NoDerivatives 4.0 International License (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/). The rights holder is Gordon Wang. See [LICENSE](./LICENSE) for the full text.
+
+- You may use and share it, also commercially, with credit to "HKC, Gordon Wang, https://hkc.wiki" and a link to the license.
+- You may modify it for your own use, but you must not share a modified version, including translations and extended versions.
+
+Earlier versions of this repository remain under the license they were published with (Apache License 2.0 or GPL 3.0).
 
 
 **Recommended reading**
