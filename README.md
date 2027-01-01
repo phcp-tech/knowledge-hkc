@@ -40,159 +40,163 @@ The specifics of the HKC classification method is as follows, generally followin
 
 HKC uses the following principles for sorting classifications: chronological order, causal relationship, level of importance.
 
-### 3.1 H0: The relationship between Human and the Self
+**0: General Works**
+
+Works without a single subject, such as general encyclopedias, periodicals, yearbooks and bibliographies, and works that span three or more systems and have no main subject. General works belong to none of the five relationships. This class is not for unclassified content. It has no lower levels yet and is not shown on hkc.wiki for now.
+
+### 3.1 H1: The relationship between Human and the Self
 
 Sorted causally.
 
-0: Philosophy
+1: Philosophy
 
-01: Metaphysics
+11: Metaphysics
 
-02: Epistemology
+12: Epistemology
 
-03: Logic
+13: Logic
 
-04: Aesthetics
+14: Aesthetics
 
-05: Ethics
+15: Ethics
 
-06: Psychology
+16: Psychology
 
-07: Consciousness Studies: This is a new classification added to the philosophy category. It contains Vijnanavada (071). Buddhist Vijnanavada has a huge and irreplaceable role in understanding the world and knowing oneself.
+17: Consciousness Studies: This is a new classification added to the philosophy category. It contains Vijnanavada (171). Buddhist Vijnanavada has a huge and irreplaceable role in understanding the world and knowing oneself.
 
-### 3.2 H1：The relationship between Human and the Divine
+### 3.2 H2：The relationship between Human and the Divine
 
 Sorted chronologically in the order of religions' emergences.
 
-11: Hinduism
+21: Hinduism
 
-12: Judaism
+22: Judaism
 
-13: Buddhism
+23: Buddhism
 
-14: Christianity
+24: Christianity
 
-15: Taoism
+25: Taoism
 
-16: Islam
+26: Islam
 
-17: Bahá'í Faith
+27: Bahá'í Faith
 
-18: Ethnic Religion
+28: Ethnic Religion
 
 [Note] According to HKC's definition of religion, the problem raised by Matteo Ricci, an Italian Catholic missionary who came to China in the 17th century, can be solved. That is, "Is Confucianism a religion?"<sup>[5]</sup>, which has caused many debates in the academic world. In fact, the answer is very direct and simple: Confucianism is not a religion since it focuses not on the relationship between human and the Divine, but on the relationship between human and human.
 
 
-### 3.3 H2：The relationship between Human and Human
+### 3.3 H3：The relationship between Human and Human
 
 Sorted causally. This category occupies 3 major categories numbered 3/4/5, which are society/culture/art. The UDC cultural and artistic classification numbering are 8 and 7, which have been adjusted here.
 
-**2: Society** 
+**3: Society** 
 
 Sorted in chronological order of contact between people.
 
-21: Family
+31: Family
 
-22: Sociology
+32: Sociology
 
-23: Economics
+33: Economics
 
-24: Politics
+34: Politics
 
-25: Law
+35: Law
 
-26: State
+36: State
 
-27: Globalization
+37: Globalization
 
-28: Management
+38: Management
 
 
-**3: Culture**
+**4: Culture**
 
 The UDC stipulates that this category is defined by each library themselves.
 
-31: Education
+41: Education
 
-32: Linguistics
+42: Linguistics
 
-33: History
+43: History
 
-34: Geography
+44: Geography
 
-35: Anthropology
+45: Anthropology
 
-36: National Culture
+46: National Culture
 
-**4: Art**
+**5: Art**
 
 Sorted in chronological order of emergence.
 
-41: Music
+51: Music
 
-42: Painting
+52: Painting
 
-43: Literature
+53: Literature
 
-44: Dance and Theater
+54: Dance and Theater
 
-45: Sculpture
+55: Sculpture
 
-46: Photography and Film
+56: Photography and Film
 
-47: Games and Sports
+57: Games and Sports
 
-48: National Art
+58: National Art
 
 
-### 3.4 H3: The relationship between Human and Nature
+### 3.4 H4: The relationship between Human and Nature
 
-This category is divided into science and technology, and reserving a major category for future technologies.
+This category is divided into science and technology.
 
-**5: Science**
+**6: Science**
 
 Sorted in both chronological order of emergence and causality.
 
-51: Math
+61: Math
 
-52: Biology
+62: Biology
 
-53: Physics
+63: Physics
 
-54: Chemistry
+64: Chemistry
 
-55: Geoscience
+65: Geoscience
 
-56: Astronomy
+66: Astronomy
 
-57: Medicine
+67: Medicine
 
-**6: Technology**
+**7: Technology**
 
 Sorted in chronological order of emergence.
 
-61: Agriculture
+71: Agriculture
 
-62: Industry
+72: Industry
 
-63: Materials
+73: Materials
 
-64: Architecture
+74: Architecture
 
-65: Transportation
+75: Transportation
 
-66: Energy
+76: Energy
 
-67: Communication
+77: Communication
 
-68: Information
+78: Information
 
-69: Aeronautics
+79: Aeronautics
 
-6A: Astronautics
+7A: Astronautics
 
 
-### 3.5 H4: The relationship between Human and New Civilization
+### 3.5 H5: The relationship between Human and New Civilization
 
 With the development of human technology, artificially created life forms and artificial intelligence life forms will appear. The civilizations developed by these two life forms will inevitably develop relations with humans. These two relationships cannot be included in any of the above relationships.
 
@@ -200,17 +204,17 @@ In addition, there is a kind of relationship-corresponding object in nature that
 
 Based on these two reasons, a new kind of relationship was established: relationship between human and new civilization.
 
-71: Futurology
+81: Futurology
 
-72: Artificial SuperIntelligence
+82: Artificial SuperIntelligence
 
-73: Artificial Life
+83: Artificial Life
 
-74: Solar System Civilization
+84: Solar System Civilization
 
-75: Galactic Civilization
+85: Galactic Civilization
 
-76: Cosmic Civilization
+86: Cosmic Civilization
 
 ## 4 HKC numbering method
 
@@ -220,27 +224,33 @@ The format is ABC.X.Y, with a total of 5 levels. **The length of a code equals i
 
 | Level | Code | Name | Type |
 | --- | --- | --- | --- |
-| 1 | 6 | Technology | System |
-| 2 | 68 | Information | Category |
-| 3 | 682 | Computer | Discipline |
-| 4 | 682.2 | Programming Language | Domain |
-| 5 | 682.2.9 | Go | Subdomain |
+| 1 | 7 | Technology | System |
+| 2 | 78 | Information | Category |
+| 3 | 782 | Computer | Discipline |
+| 4 | 782.2 | Programming Language | Domain |
+| 5 | 782.2.9 | Go | Subdomain |
 
-- A: Represents the knowledge **System**. For example, 0 represents philosophy, 1 represents religion, 6 represents technology;
+- A: Represents the knowledge **System**. For example, 1 represents philosophy, 2 represents religion, 7 represents technology;
 
-- B: Represents the **Category** under system A. For example, in technology 6, 8 represents information, that is, 68;
+- B: Represents the **Category** under system A. For example, in technology 7, 8 represents information, that is, 78;
 
-- C: Represents the **Discipline** under category B. For example, in information 68, 2 represents computer, that is, 682;
+- C: Represents the **Discipline** under category B. For example, in information 78, 2 represents computer, that is, 782;
 
-- X: Represents the **Domain** under discipline C. For example, in computer 682, 3 represents software engineering, that is, 682.3. The maximum value is 255;
+- X: Represents the **Domain** under discipline C. For example, in computer 782, 3 represents software engineering, that is, 782.3. The maximum value is 255;
 
-- Y: Represents the **Subdomain** under domain X. For example, in software engineering 682.3, 1 represents requirement and design, that is, 682.3.1. The maximum value is 255;
+- Y: Represents the **Subdomain** under domain X. For example, in software engineering 782.3, 1 represents requirement and design, that is, 782.3.1. The maximum value is 255;
 
-A 0 after the first position represents an overview class. For example, 60 is Technology Overview and 682.0 is Computer Overview. 60 and 6 are two different classes.
+A 0 after the first position represents an overview class. For example, 70 is Technology Overview and 782.0 is Computer Overview. 70 and 7 are two different classes.
 
-X and Y are integers, not decimal fractions. For example, 682.10 is on the same level as 682.1, not below it.
+A 0 in the first position represents general works. 1 to 8 are the eight knowledge systems; 9 and A-F are reserved for future use.
 
-Since each discipline or domain has a different number of classifications, a code does not need all 5 levels. For example, "Judaism" is coded as 12. Historically Judaism has not had many branches and its teachings are relatively complete and unified, so it has no lower levels.
+X and Y are integers, not decimal fractions. For example, 782.10 is on the same level as 782.1, not below it.
+
+Since each discipline or domain has a different number of classifications, a code does not need all 5 levels. For example, "Judaism" is coded as 22. Historically Judaism has not had many branches and its teachings are relatively complete and unified, so it has no lower levels.
+
+Each class also has a short English name (slug) for URLs, the same in every language. For example, the slug of 782.3 is `software-engineering`, and its page is https://hkc.wiki/en/hkc/software-engineering/ .
+
+**Change of codes**: since version 0.2.0 (2027-01-01) the first digit of every code is one higher, the relationships H0-H4 are now H1-H5, and a first digit of 0 means general works. For example, 682.3 is now 782.3, and 0 (Philosophy) is now 1.
 
 
 ## 5 HKC Scope of Use
@@ -257,9 +267,12 @@ The latest version from [hkc.wiki](https://hkc.wiki/en/):
 | 简体中文 | [Download](https://hkc.wiki/downloads/hkc-folder-zh-hans.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-zh-hans.zip) | [Download](https://hkc.wiki/downloads/hkc-json-zh-hans.zip) |
 | English | [Download](https://hkc.wiki/downloads/hkc-folder-en-us.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-en-us.zip) | [Download](https://hkc.wiki/downloads/hkc-json-en-us.zip) |
 | Français | [Download](https://hkc.wiki/downloads/hkc-folder-fr-fr.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-fr-fr.zip) | [Download](https://hkc.wiki/downloads/hkc-json-fr-fr.zip) |
+| Deutsch | [Download](https://hkc.wiki/downloads/hkc-folder-de-de.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-de-de.zip) | [Download](https://hkc.wiki/downloads/hkc-json-de-de.zip) |
 | Español | [Download](https://hkc.wiki/downloads/hkc-folder-es-es.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-es-es.zip) | [Download](https://hkc.wiki/downloads/hkc-json-es-es.zip) |
+| Português | [Download](https://hkc.wiki/downloads/hkc-folder-pt-br.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-pt-br.zip) | [Download](https://hkc.wiki/downloads/hkc-json-pt-br.zip) |
 | Русский | [Download](https://hkc.wiki/downloads/hkc-folder-ru-ru.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-ru-ru.zip) | [Download](https://hkc.wiki/downloads/hkc-json-ru-ru.zip) |
 | العربية | [Download](https://hkc.wiki/downloads/hkc-folder-ar-sa.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-ar-sa.zip) | [Download](https://hkc.wiki/downloads/hkc-json-ar-sa.zip) |
+| 日本語 | [Download](https://hkc.wiki/downloads/hkc-folder-ja-jp.zip) | [Download](https://hkc.wiki/downloads/hkc-bookmark-ja-jp.zip) | [Download](https://hkc.wiki/downloads/hkc-json-ja-jp.zip) |
 
 - **Folder**: empty folders in the structure of HKC. Unzip them and use them to organize your files.
 - **Bookmark**: an HTML file that you can import into a browser.
